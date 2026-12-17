@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T19:21:34.034554+00:00",
+ "updated": "2026-12-17T23:04:39.527650+00:00",
  "sources": {
   "willhaben": 11,
   "immowelt": 0,
-  "derstandard": "Fehler: HTTP Error 403: Forbidden",
+  "derstandard": 0,
   "immoscout24": 0,
-  "findmyhome": "Fehler: <urlopen error timed out>",
+  "findmyhome": "Fehler: HTTP Error 404: Not Found",
   "wohnnet": 0,
   "immodirekt": "Fehler: HTTP Error 404: Not Found",
   "immobilien.net": 0,
@@ -46,7 +46,7 @@
    "url": "https://www.willhaben.at/iad/immobilien/d/mietwohnungen/wien/wien-1060-mariahilf/moeblierte-50m-wohnung-im-6-bezirk-ab-maerz-2027-1315582645/",
    "img": "https://cache.willhaben.at/mmo/https://cache.willhaben.at/mmo/5/131/558/2645_1478610811_hoved.jpg",
    "source": "willhaben",
-   "checked": "2026-12-17T19:21:34.034554+00:00",
+   "checked": "2026-12-17T23:04:39.527650+00:00",
    "first_seen": "2026-12-16T19:39:46.192993+00:00"
   },
   {
@@ -62,7 +62,7 @@
    "url": "https://www.willhaben.at/iad/immobilien/d/mietwohnungen/wien/wien-1220-donaustadt/vollmoebliertes-double-studio-m-mit-all-in-miete-in-naehe-u2-donaustadtbruecke-1849285537/",
    "img": "https://cache.willhaben.at/mmo/https://cache.willhaben.at/mmo/7/184/928/5537_1610337067_hoved.jpg",
    "source": "willhaben",
-   "checked": "2026-12-17T19:21:34.034554+00:00",
+   "checked": "2026-12-17T23:04:39.527650+00:00",
    "first_seen": "2026-11-15T20:45:49.360272+00:00"
   },
   {
@@ -78,7 +78,7 @@
    "url": "https://www.willhaben.at/iad/immobilien/d/mietwohnungen/wien/wien-1220-donaustadt/vollmoebliertes-double-studio-s-mit-all-in-miete-in-naehe-u2-donaustadtbruecke-963985116/",
    "img": "https://cache.willhaben.at/mmo/https://cache.willhaben.at/mmo/6/963/985/116_-1069965862_hoved.jpg",
    "source": "willhaben",
-   "checked": "2026-12-17T19:21:34.034554+00:00",
+   "checked": "2026-12-17T23:04:39.527650+00:00",
    "first_seen": "2026-11-15T20:45:49.360272+00:00"
   },
   {
@@ -94,7 +94,7 @@
    "url": "https://www.willhaben.at/iad/immobilien/d/neubauprojekt/wien/wien-1020-leopoldstadt/kleine-bueros-nahe-praterstern-ab-sofort-zur-all-in-miete-verfuegbar-1545486499/",
    "img": "https://cache.willhaben.at/mmo/https://cache.willhaben.at/mmo/9/154/548/6499_-640177310_hoved.jpg",
    "source": "willhaben",
-   "checked": "2026-12-17T19:21:34.034554+00:00",
+   "checked": "2026-12-17T23:04:39.527650+00:00",
    "first_seen": "2026-11-23T06:02:46.995715+00:00"
   },
   {
@@ -110,7 +110,7 @@
    "url": "https://www.willhaben.at/iad/immobilien/d/mietwohnungen/wien/wien-1070-neubau/lager-atelier-studio-uebungsraum-1119853685/",
    "img": "https://cache.willhaben.at/mmo/https://cache.willhaben.at/mmo/5/111/985/3685_-1117931539_hoved.jpg",
    "source": "willhaben",
-   "checked": "2026-12-17T19:21:34.034554+00:00",
+   "checked": "2026-12-17T23:04:39.527650+00:00",
    "first_seen": "2026-12-11T15:16:09.773421+00:00"
   },
   {
@@ -126,7 +126,7 @@
    "url": "https://www.willhaben.at/iad/immobilien/d/mietwohnungen/wien/wien-1060-mariahilf/kurzzeitmiete-helle-wohnung-mit-balkon-mariahilferstrasse-ende-dez-bis-mitte-maerz-moeglich-1379996882/",
    "img": "https://cache.willhaben.at/mmo/https://cache.willhaben.at/mmo/2/137/999/6882_-1904350277_hoved.jpg",
    "source": "willhaben",
-   "checked": "2026-12-17T19:21:34.034554+00:00",
+   "checked": "2026-12-17T23:04:39.527650+00:00",
    "first_seen": "2026-12-16T19:39:46.192993+00:00"
   },
   {
@@ -142,7 +142,7 @@
    "url": "https://www.willhaben.at/iad/immobilien/d/mietwohnungen/wien/wien-1020-leopoldstadt/die-zimmerei-dein-winter-in-wien-moebliertes-apartment-nahe-der-universitaet-sfu-wu-bigger-bude-764581368/",
    "img": "https://cache.willhaben.at/mmo/https://cache.willhaben.at/mmo/8/764/581/368_2141972393_hoved.jpg",
    "source": "willhaben",
-   "checked": "2026-12-17T19:21:34.034554+00:00",
+   "checked": "2026-12-17T23:04:39.527650+00:00",
    "first_seen": "2026-11-15T20:45:49.360272+00:00"
   },
   {
@@ -158,7 +158,7 @@
    "url": "https://www.willhaben.at/iad/immobilien/d/mietwohnungen/wien/wien-1090-alsergrund/charmante-1-zimmer-wohnung-im-dachgeschoss-nahe-schottentor-1061930686/",
    "img": "https://cache.willhaben.at/mmo/https://cache.willhaben.at/mmo/6/106/193/0686_1850396252_hoved.jpg",
    "source": "willhaben",
-   "checked": "2026-12-17T19:21:34.034554+00:00",
+   "checked": "2026-12-17T23:04:39.527650+00:00",
    "first_seen": "2026-11-20T14:54:52.176887+00:00"
   },
   {
@@ -174,7 +174,7 @@
    "url": "https://www.willhaben.at/iad/immobilien/d/mietwohnungen/wien/wien-1020-leopoldstadt/die-zimmerei-prater-uni-naehe-moeblierte-wohnung-mit-balkon-in-der-leopoldstadt-large-bude-1863023441/",
    "img": "https://cache.willhaben.at/mmo/https://cache.willhaben.at/mmo/1/186/302/3441_-196179262_hoved.jpg",
    "source": "willhaben",
-   "checked": "2026-12-17T19:21:34.034554+00:00",
+   "checked": "2026-12-17T23:04:39.527650+00:00",
    "first_seen": "2026-11-15T20:45:49.360272+00:00"
   },
   {
@@ -190,7 +190,7 @@
    "url": "https://www.willhaben.at/iad/immobilien/d/mietwohnungen/wien/wien-1020-leopoldstadt/1020-wien-stuwerstrasse-generalsanierte-perfekt-aufgeteilte-2-zimmer-altbauwohnung-ca-42-m2-langfristig-zu-vermieten-1284190879/",
    "img": "https://cache.willhaben.at/mmo/https://cache.willhaben.at/mmo/9/128/419/0879_1203352265_hoved.jpg",
    "source": "willhaben",
-   "checked": "2026-12-17T19:21:34.034554+00:00",
+   "checked": "2026-12-17T23:04:39.527650+00:00",
    "first_seen": "2026-12-14T22:53:55.218879+00:00"
   }
  ]
